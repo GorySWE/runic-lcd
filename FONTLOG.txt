@@ -1,0 +1,16 @@
+FONTLOG for Runic LCD
+=====================
+
+Basic Font Information
+----------------------
+Runic LCD is a monospaced segment-display typeface for the Unicode Runic block, with Latin letters mapped to medieval Swedish runes. Four styles: Regular, Italic, Bold, Bold Italic.
+
+ChangeLog
+---------
+10 December 2026 (Göran Lindqvist) Runic LCD Version 1.000
+- Initial release.
+
+Acknowledgements
+----------------
+N: Göran Lindqvist
+D: Design of the segment grid and all glyphs
